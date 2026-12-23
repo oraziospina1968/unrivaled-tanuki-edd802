@@ -5,20 +5,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rotta Ideale — Idee, consigli e viaggi su misura per te</title>
-<meta name="description" content="Rotta Ideale: il tuo Personal Travel Shopper. Idee di viaggio, guide dettagliate e consulenza personalizzata con Orazio Spina, con I Consulenti di Viaggio.">
+<meta name="description" content="Rotta Ideale: il tuo Personal Travel Shopper. Idee di viaggio, guide dettagliate e consulenza personalizzata con Orazio Spina.">
 <link rel="canonical" href="https://rottaideale.it/">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/png" href="https://rottaideale.it/favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://rottaideale.it/">
 <meta property="og:title" content="Rotta Ideale — Idee, consigli e viaggi su misura per te">
-<meta property="og:description" content="Rotta Ideale: il tuo Personal Travel Shopper. Idee di viaggio, guide dettagliate e consulenza personalizzata con Orazio Spina, con I Consulenti di Viaggio.">
+<meta property="og:description" content="Rotta Ideale: il tuo Personal Travel Shopper. Idee di viaggio, guide dettagliate e consulenza personalizzata con Orazio Spina.">
 <meta property="og:image" content="https://rottaideale.it/og-image.jpg">
 <meta property="og:locale" content="it_IT">
 <meta property="og:site_name" content="Rotta Ideale">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Rotta Ideale — Idee, consigli e viaggi su misura per te">
-<meta name="twitter:description" content="Rotta Ideale: il tuo Personal Travel Shopper. Idee di viaggio, guide dettagliate e consulenza personalizzata con Orazio Spina, con I Consulenti di Viaggio.">
+<meta name="twitter:description" content="Rotta Ideale: il tuo Personal Travel Shopper. Idee di viaggio, guide dettagliate e consulenza personalizzata con Orazio Spina.">
 <meta name="twitter:image" content="https://rottaideale.it/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -257,6 +257,24 @@
   }
   .offerte-footer-bar .left{display:flex; align-items:center; gap:0.7rem; color:rgba(255,255,255,0.7);}
   .offerte-footer-bar a{color:var(--teal); font-weight:700; font-size:0.8rem; letter-spacing:0.02em;}
+  /* ---------- TRAVEL GUIDES ---------- */
+  .tg-grid{display:grid; grid-template-columns:1.7fr 1fr; gap:1.4rem; margin-bottom:3rem;}
+  .tg-card{display:flex; gap:1.6rem; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); border-radius:18px; padding:1.4rem;}
+  .tg-cover{flex:0 0 170px;}
+  .tg-cover img{width:170px; height:auto; border-radius:8px; box-shadow:0 14px 30px rgba(0,0,0,0.35); display:block;}
+  .tg-body h3{font-size:1.5rem; font-weight:800; color:#fff; margin:0.6rem 0 0.1rem;}
+  .tg-sub{font-style:italic; color:var(--teal); font-weight:700; margin:0 0 0.8rem;}
+  .tg-body p{color:rgba(255,255,255,0.75); font-size:0.92rem; line-height:1.6;}
+  .tg-ctas{display:flex; gap:0.7rem; flex-wrap:wrap; margin-top:1.1rem;}
+  .tg-tag{display:inline-block; background:var(--teal); color:#fff; font-size:0.7rem; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; padding:0.3rem 0.7rem; border-radius:999px;}
+  .tg-soon{background:rgba(255,255,255,0.14);}
+  .tg-next{background:rgba(255,255,255,0.03); border:1px dashed rgba(255,255,255,0.25); border-radius:18px; padding:1.4rem;}
+  .tg-next h3{color:#fff; font-size:1.2rem; font-weight:800; margin:0.7rem 0 0.4rem;}
+  .tg-next p{color:rgba(255,255,255,0.7); font-size:0.9rem;}
+  .tg-next ul{color:#fff; margin:0.8rem 0 1.1rem 1.1rem; line-height:1.9; font-size:0.92rem;}
+  .tg-next .tlink{color:var(--teal); font-weight:700;}
+  @media (max-width:860px){ .tg-grid{grid-template-columns:1fr;} .tg-card{flex-direction:column;} .tg-cover{flex:none;} }
+
 
   /* ---------- FEED LIVE (integrato) ---------- */
   .feed-block{border-top:1px solid rgba(255,255,255,0.12); margin-top:2.6rem; padding-top:2.6rem;}
@@ -377,16 +395,16 @@
 
 <header>
   <div class="nav">
-    <a href="index.html" class="nav-logo" style="text-decoration:none; color:inherit;">
+    <a class='nav-logo' href='/' style='text-decoration:none; color:inherit;'>
       <img src="images/logo-nav.png" alt="Rotta Ideale">
       <span>ROTTA IDEALE</span>
     </a>
     <nav class="navlinks">
-      <a href="index.html" class="active">HOME</a>
+      <a class='active' href='/'>HOME</a>
       <a href="#idee">IDEE DI VIAGGIO</a>
-      <a href="trova-la-tua-rotta.html">TROVA LA TUA ROTTA</a>
-      <a href="consigli.html">CONSIGLI &amp; GUIDE</a>
-      <a href="#offerte">OFFERTE</a>
+      <a href='/trova-la-tua-rotta'>TROVA LA TUA ROTTA</a>
+      <a href='/consigli'>CONSIGLI &amp; GUIDE</a>
+      <a href="#travel-guides">TRAVEL GUIDES</a>
       <a href="#chi-siamo">CHI SIAMO</a>
       <a href="#faq">FAQ</a>
       <a href="#richiesta-card">CONTATTI</a>
@@ -401,12 +419,11 @@
   <svg class="balloon" style="top:5%; left:22%; width:16px; height:21px;" viewBox="0 0 34 44"><ellipse cx="17" cy="17" rx="15" ry="17" fill="#fff" opacity="0.7"/></svg>
   <div class="wrap hero-inner">
     <div>
-      <div class="collab-badge">
-        <span style="font-size:0.68rem; color:var(--ink-soft); padding-left:0.2rem;">In collaborazione con</span>
-        <img src="images/logo-partner.png" alt="I Consulenti di Viaggio">
+      <div class="collab-badge" style="padding:0.45rem 0.9rem;">
+        <span style="font-size:0.74rem; font-weight:700; color:var(--navy); letter-spacing:0.02em;">Personal Travel Shopper · 30 anni nell'ospitalità</span>
       </div>
       <h1>Idee, consigli<br>e viaggi su misura<br><em>per te.</em></h1>
-      <p class="lead">Ti ispiriamo con idee di viaggio uniche e costruiamo insieme l'esperienza perfetta — con la garanzia di un circuito di vendita ufficiale.</p>
+      <p class="lead">Ti ispiriamo con idee di viaggio uniche e costruiamo insieme l'esperienza perfetta, con trent'anni di esperienza nell'ospitalità dalla tua parte.</p>
       <div class="hero-ctas">
         <a href="#richiesta-card" class="btn btn-teal">Richiedi il tuo viaggio personalizzato</a>
         <a href="#idee" class="btn btn-outline-light">Scopri le idee di viaggio</a>
@@ -445,7 +462,7 @@
         Invia la tua richiesta
         <svg class="icon" viewBox="0 0 24 24" style="width:16px;height:16px;color:#fff;"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
       </button>
-      <p class="req-note">Ti risponderemo via email dal nostro consulente entro 24 ore. Oppure <a href="https://wa.me/393276263088?text=Ciao%2C%20ho%20visto%20il%20sito%20Rotta%20Ideale%20e%20vorrei%20un%27informazione." target="_blank" rel="noopener" style="color:var(--teal); font-weight:600; text-decoration:underline;">scrivimi subito su WhatsApp →</a></p>
+      <p class="req-note">Ti rispondo via email entro 24 ore. Oppure <a href="https://wa.me/393276263088?text=Ciao%2C%20ho%20visto%20il%20sito%20Rotta%20Ideale%20e%20vorrei%20un%27informazione." target="_blank" rel="noopener" style="color:var(--teal); font-weight:600; text-decoration:underline;">scrivimi subito su WhatsApp →</a></p>
     </form>
   </div>
 </section>
@@ -460,7 +477,7 @@
       <h2>Non sai ancora dove andare? Te lo dico io in 5 domande.</h2>
       <p>Rispondi al quiz "Trova la tua Rotta Ideale" e scopri la meta pensata su misura per te — più altre tre da tenere d'occhio.</p>
     </div>
-    <a href="trova-la-tua-rotta.html" class="quiz-banner-btn">Inizia il quiz →</a>
+    <a class='quiz-banner-btn' href='/trova-la-tua-rotta'>Inizia il quiz →</a>
   </div>
 </section>
 
@@ -491,25 +508,25 @@
       <span class="eyebrow">Lasciati ispirare</span>
       <h2>Idee di viaggio per ogni desiderio</h2>
       <p>Destinazioni, esperienze e itinerari selezionati per farti sognare e partire con il piede giusto.</p>
-      <a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener" class="more-link">Tutte le idee di viaggio →</a>
+      <a href="/trova-la-tua-rotta" class="more-link">Trova la tua meta con il quiz →</a>
     </div>
     <div class="idee-cards">
-      <a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener" class="idee-card g-mare">
+      <a href="/trova-la-tua-rotta" class="idee-card g-mare">
         <span class="badge"><svg class="icon" viewBox="0 0 24 24"><path d="M2 17c1.5 1.3 3 1.3 4.5 0s3-1.3 4.5 0 3 1.3 4.5 0 3-1.3 4.5 0"/><path d="M2 12c1.5 1.3 3 1.3 4.5 0s3-1.3 4.5 0 3 1.3 4.5 0 3-1.3 4.5 0"/></svg></span>
         <h4>Mare e Relax</h4>
         <p>Sogni tropicali e benessere totale.</p>
       </a>
-      <a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener" class="idee-card g-avv">
+      <a href="/trova-la-tua-rotta" class="idee-card g-avv">
         <span class="badge"><svg class="icon" viewBox="0 0 24 24"><path d="M3 20l6-11 4 7 3-5 5 9H3z"/></svg></span>
         <h4>Avventura e Natura</h4>
         <p>Per chi ama esplorare senza confini.</p>
       </a>
-      <a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener" class="idee-card g-cult">
+      <a href="/trova-la-tua-rotta" class="idee-card g-cult">
         <span class="badge"><svg class="icon" viewBox="0 0 24 24"><path d="M4 21h16M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></span>
         <h4>Cultura e Città</h4>
         <p>Arte, storia e tradizioni da vivere intensamente.</p>
       </a>
-      <a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener" class="idee-card g-misura">
+      <a href="/trova-la-tua-rotta" class="idee-card g-misura">
         <span class="badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7.5-5-7.5-11A7.5 7.5 0 0 1 12 3a7.5 7.5 0 0 1 7.5 7c0 6-7.5 11-7.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span>
         <h4>Viaggi su misura</h4>
         <p>Ogni viaggio è unico, come te.</p>
@@ -518,100 +535,41 @@
   </div>
 </section>
 
-<section class="offerte-section" id="offerte">
+<section class="offerte-section" id="travel-guides">
   <div class="wrap">
     <div class="offerte-head">
       <div>
-        <span class="eyebrow" style="color:var(--teal);">Offerte in evidenza</span>
-        <h2>Le proposte dei nostri Consulenti di Viaggio</h2>
-        <p>Scopri le offerte e le proposte aggiornate direttamente dal nostro partner.</p>
-        <a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener" class="btn btn-teal">Vedi tutte le proposte</a>
-      </div>
-      <div class="carousel-nav">
-        <button aria-label="Precedente" onclick="document.getElementById('offerRow').scrollBy({left:-290,behavior:'smooth'})">
-          <svg class="icon" viewBox="0 0 24 24" style="width:16px;height:16px;color:#fff;"><path d="M15 6l-6 6 6 6"/></svg>
-        </button>
-        <button aria-label="Successivo" onclick="document.getElementById('offerRow').scrollBy({left:290,behavior:'smooth'})">
-          <svg class="icon" viewBox="0 0 24 24" style="width:16px;height:16px;color:#fff;"><path d="M9 6l6 6-6 6"/></svg>
-        </button>
+        <span class="eyebrow" style="color:var(--teal);">Rotta Ideale · Travel Guides</span>
+        <h2>Le mie guide di viaggio</h2>
+        <p>Guide scritte da chi i posti li ha vissuti, non solo visitati. Su Amazon in Kindle e copertina flessibile.</p>
       </div>
     </div>
 
-    <div class="offer-row" id="offerRow">
-      <a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener" class="offer-card">
-        <div class="offer-photo o1"><span class="offer-tag">Volo incluso</span></div>
-        <div class="offer-body">
-          <h4>Budapest</h4>
-          <div class="duration">4 giorni / 3 notti</div>
-          <div class="price">da €390 <span>a persona</span></div>
+    <div class="tg-grid">
+      <article class="tg-card tg-featured">
+        <a class="tg-cover" href="https://www.amazon.it/dp/B0HTKBDTXJ" target="_blank" rel="noopener"><img src="images/cover-guida-repubblica-dominicana.jpg" alt="Copertina della guida Repubblica Dominicana: Il Paese che mi ha insegnato a rallentare" loading="lazy"></a>
+        <div class="tg-body">
+          <span class="tg-tag">Disponibile ora</span>
+          <h3>Repubblica Dominicana</h3>
+          <p class="tg-sub">Il Paese che mi ha insegnato a rallentare</p>
+          <p>Sono arrivato in Repubblica Dominicana per dirigere un resort e ne sono ripartito con una seconda casa. In queste pagine ti porto oltre la cartolina: i colmado e i mercati, le spiagge deserte di Samaná, le megattere della baia, le mangrovie di Los Haitises.</p>
+          <div class="tg-ctas">
+            <a class="btn btn-teal" href="https://www.amazon.it/dp/B0HTKBDTXJ" target="_blank" rel="noopener">Versione Kindle</a>
+            <a class="btn btn-outline-light" href="https://www.amazon.it/dp/B0HX7RLR7G" target="_blank" rel="noopener">Copertina flessibile</a>
+          </div>
         </div>
-      </a>
-      <a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener" class="offer-card">
-        <div class="offer-photo o2"><span class="offer-tag">Tour di gruppo</span></div>
-        <div class="offer-body">
-          <h4>Giappone Essenziale</h4>
-          <div class="duration">10 giorni / 9 notti</div>
-          <div class="price">da €2.190 <span>a persona</span></div>
-        </div>
-      </a>
-      <a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener" class="offer-card">
-        <div class="offer-photo o3"><span class="offer-tag">Volo incluso</span></div>
-        <div class="offer-body">
-          <h4>Thailandia Express</h4>
-          <div class="duration">9 giorni / 8 notti</div>
-          <div class="price">da €1.290 <span>a persona</span></div>
-        </div>
-      </a>
-      <a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener" class="offer-card">
-        <div class="offer-photo o4"><span class="offer-tag">Volo incluso</span></div>
-        <div class="offer-body">
-          <h4>New York</h4>
-          <div class="duration">5 giorni / 4 notti</div>
-          <div class="price">da €890 <span>a persona</span></div>
-        </div>
-      </a>
-      <a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener" class="offer-card">
-        <div class="offer-photo o5"><span class="offer-tag">Crociera</span></div>
-        <div class="offer-body">
-          <h4>Mediterraneo in Crociera</h4>
-          <div class="duration">7 giorni / 6 notti</div>
-          <div class="price">da €690 <span>a persona</span></div>
-        </div>
-      </a>
-      <a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener" class="offer-card">
-        <div class="offer-photo o6"><span class="offer-tag">Luna di miele</span></div>
-        <div class="offer-body">
-          <h4>Maldive, Luna di Miele</h4>
-          <div class="duration">7 notti</div>
-          <div class="price">da €1.890 <span>a persona</span></div>
-        </div>
-      </a>
-      <a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener" class="offer-card">
-        <div class="offer-photo o7"><span class="offer-tag">Tour di gruppo</span></div>
-        <div class="offer-body">
-          <h4>Marocco Imperiale</h4>
-          <div class="duration">8 giorni / 7 notti</div>
-          <div class="price">da €990 <span>a persona</span></div>
-        </div>
-      </a>
-      <a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener" class="offer-card">
-        <div class="offer-photo o8"><span class="offer-tag">Tour individuale</span></div>
-        <div class="offer-body">
-          <h4>Islanda su Misura</h4>
-          <div class="duration">6 giorni / 5 notti</div>
-          <div class="price">da €1.450 <span>a persona</span></div>
-        </div>
-      </a>
-    </div>
-
-    <div class="dots"><span class="active"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-
-    <div class="offerte-footer-bar">
-      <div class="left">
-        <svg class="icon" viewBox="0 0 24 24" style="width:18px;height:18px;color:rgba(255,255,255,0.6);"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 2v4M16 2v4M4 10h16"/></svg>
-        <span>Le proposte sono pubblicate dai Consulenti di Viaggio — i prezzi mostrati sono indicativi.</span>
+      </article>
+      <div class="tg-next">
+        <span class="tg-tag tg-soon">Prossimamente</span>
+        <h3>Le prossime rotte</h3>
+        <p>La serie continua: sto lavorando ai prossimi volumi. Vuoi sapere quando escono?</p>
+        <ul>
+          <li>Islanda</li>
+          <li>Argentina</li>
+          <li>Mercatini di Natale in Europa</li>
+        </ul>
+        <a class="tlink" href="mailto:info@rottaideale.it?subject=Avvisami%20quando%20esce%20una%20nuova%20guida">Avvisami quando esce →</a>
       </div>
-      <a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener">Scopri di più su I Consulenti di Viaggio →</a>
     </div>
 
     <div class="feed-block">
@@ -640,7 +598,7 @@
 
 <section class="teaser-section">
   <div class="wrap teaser-grid">
-    <a href="consigli.html" class="teaser-card t1">
+    <a class='teaser-card t1' href='/consigli'>
       <h4>Consigli &amp; Guide</h4>
       <p>Tutto quello che ti serve sapere per viaggiare al meglio.</p>
       <span class="tlink">Leggi i nostri articoli →</span>
@@ -665,12 +623,12 @@
       <span class="role">30+ anni nell'ospitalità · Personal Travel Shopper</span>
       <h2>Orazio Spina</h2>
       <p>Prima di proporti una vacanza, lasciami raccontarti perché puoi fidarti, perché diciamocelo: nessuno affida a uno sconosciuto l'unica vacanza dell'anno o magari il sogno di una vita.</p>
-      <p>Da oltre trent'anni lavoro nell'ospitalità, non da dietro una scrivania ma dentro gli hotel: oltre tredici strutture dirette dal 2006 a oggi, tre hotel aperti da zero, una proprietà portata nel circuito Leading Hotels of the World, il riconoscimento di Professionista dell'Anno nel 2012. Oggi sono anche co-fondatore di una società di consulenza alberghiera, e continuo a dirigere personalmente un resort di lusso in Sicilia. La cura con cui per trent'anni ho gestito l'accoglienza dei miei ospiti è la stessa che metto in ogni viaggio che costruisco per te.</p>
+      <p>Da oltre trent'anni lavoro nell'ospitalità, non da dietro una scrivania ma dentro gli hotel: oltre tredici strutture dirette dal 2006 a oggi, tre hotel aperti da zero, una proprietà portata nel circuito Leading Hotels of the World, il riconoscimento di Professionista dell'Anno nel 2012 e di nuovo nel 2026. Oggi sono anche co-fondatore di una società di consulenza alberghiera, e continuo a dirigere personalmente un resort di lusso in Sicilia. La cura con cui per trent'anni ho gestito l'accoglienza dei miei ospiti è la stessa che metto in ogni viaggio che costruisco per te.</p>
       <p>In tutti questi anni ho viaggiato molto, e quella che era curiosità è diventata, col tempo, una vera passione. C'è però un posto che è diventato casa: la Repubblica Dominicana. Ho una casa lì, famiglia, e anche se oggi vivo in Italia, la conosco non da turista ma da chi ci torna ogni anno. Se stai pensando a quella meta, sono probabilmente la persona più adatta a cui chiedere.</p>
       <div class="chisiamo-contacts">
         <a href="tel:3276263088">327 626 3088</a>
         <a href="https://wa.me/393276263088?text=Ciao%2C%20ho%20visto%20il%20sito%20Rotta%20Ideale%20e%20vorrei%20un%27informazione." target="_blank" rel="noopener">WhatsApp</a>
-        <a href="mailto:orazio.spina@borsaviaggi.net">Email</a>
+        <a href="mailto:info@rottaideale.it">Email</a>
         <a href="https://www.instagram.com/rottaideale/" target="_blank" rel="noopener">Instagram</a>
       </div>
     </div>
@@ -688,7 +646,7 @@
           <svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
         </button>
         <div class="faq-answer">
-          <p>No. Rotta Ideale è il mio marchio personale come consulente di viaggio. Le prenotazioni e le condizioni di vendita sono gestite da Borsaviaggi S.r.l., agenzia di viaggi licenziata, tramite il circuito I Consulenti di Viaggio. Io ascolto, costruisco la rotta giusta per te e ti accompagno fino alla partenza — la parte contrattuale passa da un'agenzia vera, con tutte le garanzie di legge.</p>
+          <p>No. Rotta Ideale è il mio marchio personale di consulenza di viaggio: non sono un'agenzia e non vendo pacchetti. Ascolto, costruisco con te la rotta giusta, ti indico voli, strutture ed esperienze affidabili e ti accompagno fino alla partenza. Le prenotazioni le fai tu, direttamente con i fornitori, alle loro condizioni.</p>
         </div>
       </div>
       <div class="faq-item">
@@ -697,7 +655,7 @@
           <svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
         </button>
         <div class="faq-answer">
-          <p>Quattro passaggi: ti ascolto per capire cosa cerchi, seleziono le proposte più adatte tra centinaia di soluzioni, fissiamo un appuntamento per rivedere ogni dettaglio insieme, e infine prenoti in sicurezza tramite il circuito ufficiale.</p>
+          <p>Quattro passaggi: ti ascolto per capire cosa cerchi, seleziono le proposte più adatte tra centinaia di soluzioni, fissiamo un appuntamento per rivedere ogni dettaglio insieme, e infine prenoti tu, direttamente con i fornitori che abbiamo scelto insieme, con il mio supporto fino alla partenza.</p>
         </div>
       </div>
       <div class="faq-item">
@@ -711,11 +669,11 @@
       </div>
       <div class="faq-item">
         <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
-          <span>È sicuro prenotare tramite un consulente affiliato?</span>
+          <span>Chi gestisce prenotazioni e pagamenti?</span>
           <svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
         </button>
         <div class="faq-answer">
-          <p>Sì. Anche se il primo contatto è con me, ogni prenotazione avviene tramite Borsaviaggi S.r.l., agenzia di viaggi regolarmente licenziata. Hai le stesse tutele di chi prenota in una qualunque agenzia di viaggio fisica.</p>
+          <p>Tu, direttamente con compagnie aeree, hotel e operatori: i pagamenti non passano da me. Ti aiuto a scegliere fornitori affidabili e a leggere bene condizioni, cancellazioni e assicurazioni prima di confermare.</p>
         </div>
       </div>
       <div class="faq-item">
@@ -759,7 +717,7 @@
       "name": "Rotta Ideale vende viaggi direttamente?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Rotta Ideale è il marchio personale di Orazio Spina come consulente di viaggio. Le prenotazioni e le condizioni di vendita sono gestite da Borsaviaggi S.r.l., agenzia di viaggi licenziata, tramite il circuito I Consulenti di Viaggio."
+        "text": "No. Rotta Ideale è il marchio personale di consulenza di viaggio di Orazio Spina: non è un'agenzia e non vende pacchetti. Le prenotazioni si fanno direttamente con i fornitori, alle loro condizioni."
       }
     },
     {
@@ -767,7 +725,7 @@
       "name": "Come funziona una richiesta di viaggio?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Quattro passaggi: ascolto delle esigenze, selezione delle proposte, appuntamento per rivedere i dettagli, prenotazione in sicurezza tramite il circuito ufficiale."
+        "text": "Quattro passaggi: ascolto delle esigenze, selezione delle proposte, appuntamento per rivedere i dettagli, prenotazione diretta con i fornitori scelti insieme."
       }
     },
     {
@@ -780,10 +738,10 @@
     },
     {
       "@type": "Question",
-      "name": "È sicuro prenotare tramite un consulente affiliato?",
+      "name": "Chi gestisce prenotazioni e pagamenti?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sì. Ogni prenotazione avviene tramite Borsaviaggi S.r.l., agenzia di viaggi regolarmente licenziata, con le stesse tutele di una qualunque agenzia di viaggio fisica."
+        "text": "Il viaggiatore, direttamente con compagnie aeree, hotel e operatori: i pagamenti non passano da Rotta Ideale. Orazio aiuta a scegliere fornitori affidabili e a leggere le condizioni prima di confermare."
       }
     },
     {
@@ -819,11 +777,11 @@
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "name": "Rotta Ideale",
-  "description": "Consulenza di viaggio personalizzata: idee di viaggio, guide dettagliate e itinerari su misura, a cura di Orazio Spina, consulente di viaggio affiliato al circuito I Consulenti di Viaggio. Le prenotazioni sono gestite da Borsaviaggi S.r.l.",
+  "description": "Consulenza di viaggio personalizzata: idee di viaggio, guide dettagliate e itinerari su misura, a cura di Orazio Spina, consulente di viaggio con oltre 30 anni di esperienza nell'ospitalità. Autore della collana Rotta Ideale · Travel Guides.",
   "url": "https://rottaideale.it/",
   "logo": "https://rottaideale.it/favicon.png",
   "image": "https://rottaideale.it/og-image.jpg",
-  "email": "orazio.spina@borsaviaggi.net",
+  "email": "info@rottaideale.it",
   "telephone": "+393276263088",
   "areaServed": "IT",
   "founder": {
@@ -843,8 +801,8 @@
     <div class="footer-grid">
       <div class="footer-pillar">
         <svg class="icon" viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg>
-        <h5>Affidabilità</h5>
-        <p>Grazie all'esperienza del network I Consulenti di Viaggio.</p>
+        <h5>Esperienza</h5>
+        <p>Oltre 30 anni nell'ospitalità, dalla parte di chi accoglie.</p>
       </div>
       <div class="footer-pillar">
         <svg class="icon" viewBox="0 0 24 24"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/></svg>
@@ -862,20 +820,20 @@
         <p>I migliori consigli da chi viaggia e conosce.</p>
       </div>
     </div>
-    <div class="footer-logo"><a href="#" class="logo-badge" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" aria-label="Torna in cima"><img src="images/icon-back-to-top.png" alt="Rotta Ideale"></a><a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener" class="logo-badge"><img class="partner" src="images/logo-partner-badge.png" alt="I Consulenti di Viaggio"></a></div>
+    <div class="footer-logo"><a href="#" class="logo-badge" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" aria-label="Torna in cima"><img src="images/icon-back-to-top.png" alt="Rotta Ideale"></a></div>
     <div class="footer-bottom">
       <span>© 2026 Rotta Ideale — Orazio Spina</span>
       <div>
         <a href="tel:3276263088">327 626 3088</a>
         <a href="https://wa.me/393276263088?text=Ciao%2C%20ho%20visto%20il%20sito%20Rotta%20Ideale%20e%20vorrei%20un%27informazione." target="_blank" rel="noopener">WhatsApp</a>
-        <a href="mailto:orazio.spina@borsaviaggi.net">Email</a>
+        <a href="mailto:info@rottaideale.it">Email</a>
         <a href="https://www.instagram.com/rottaideale/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.facebook.com/rottaideale" target="_blank" rel="noopener">Facebook</a>
-        <a href="https://www.iconsulentidiviaggio.it/rottaideale" target="_blank" rel="noopener">Prenota</a>
+        <a href="/#travel-guides">Travel Guides</a>
       </div>
     </div>
-    <p class="footer-legal">Orazio Spina opera come consulente di viaggio affiliato al circuito I Consulenti di Viaggio. Le prenotazioni e le condizioni di vendita sono gestite da Borsaviaggi S.r.l., agenzia di viaggi licenziata, tramite iconsulentidiviaggio.it/rottaideale.</p>
-    <p class="footer-legal" style="margin-top:0.6rem;"><a href="privacy-policy.html" style="color:rgba(255,255,255,0.5); text-decoration:underline;">Privacy Policy</a> &nbsp;·&nbsp; <a href="cookie-policy.html" style="color:rgba(255,255,255,0.5); text-decoration:underline;">Cookie Policy</a> &nbsp;·&nbsp; <a href="#" onclick="reopenCookiePrefs(); return false;" style="color:rgba(255,255,255,0.5); text-decoration:underline;">Preferenze cookie</a></p>
+    <p class="footer-legal">Rotta Ideale è il marchio di consulenza di viaggio di Orazio Spina. Rotta Ideale non è un'agenzia di viaggi né un tour operator e non vende pacchetti turistici: le prenotazioni si fanno direttamente con compagnie, strutture e operatori, alle loro condizioni.</p>
+    <p class="footer-legal" style="margin-top:0.6rem;"><a href='/privacy-policy' style='color:rgba(255,255,255,0.5); text-decoration:underline;'>Privacy Policy</a> &nbsp;·&nbsp; <a href='/cookie-policy' style='color:rgba(255,255,255,0.5); text-decoration:underline;'>Cookie Policy</a> &nbsp;·&nbsp; <a href="#" onclick="reopenCookiePrefs(); return false;" style="color:rgba(255,255,255,0.5); text-decoration:underline;">Preferenze cookie</a></p>
   </div>
 </footer>
 
@@ -913,7 +871,7 @@
       'Tipologia di viaggio: ' + type,
       ''
     ];
-    const mailto = 'mailto:orazio.spina@borsaviaggi.net'
+    const mailto = 'mailto:info@rottaideale.it'
       + '?subject=' + encodeURIComponent(subject)
       + '&body=' + encodeURIComponent(bodyLines.join('\n'));
 
@@ -975,7 +933,7 @@
 
 <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="Preferenze cookie" aria-live="polite">
   <div class="cookie-banner-inner">
-    <p>Usiamo cookie tecnici necessari al funzionamento del sito e, solo con il tuo consenso, cookie di terze parti per mostrare il feed social (Instagram/Facebook). Consulta la <a href="cookie-policy.html">Cookie Policy</a>.</p>
+    <p>Usiamo cookie tecnici necessari al funzionamento del sito e, solo con il tuo consenso, cookie di terze parti per mostrare il feed social (Instagram/Facebook). Consulta la <a href='/cookie-policy'>Cookie Policy</a>.</p>
     <div class="cookie-banner-actions">
       <button type="button" class="cookie-btn-reject" onclick="cookieConsent('reject')">Solo necessari</button>
       <button type="button" class="cookie-btn-accept" onclick="cookieConsent('accept')">Accetta tutti</button>

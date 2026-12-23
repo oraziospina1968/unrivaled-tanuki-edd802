@@ -1,0 +1,12 @@
+Aggiornamento rottaideale.it - 23 dicembre 2026
+
+SOSTITUISCI nel sito questi file:
+  index.html, consigli.html, trova-la-tua-rotta.html, privacy-policy.html, cookie-policy.html, sitemap.xml
+
+AGGIUNGI:
+  images/cover-guida-repubblica-dominicana.jpg
+  _redirects   (manda i vecchi link delle guide alla sezione Travel Guides)
+
+ELIMINA dal sito:
+  guida-repubblica-dominicana.html, guida-islanda.html, guida-argentina.html, guida-mercatini-natale.html
+  images/logo-partner.png, images/logo-partner-badge.png
